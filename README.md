@@ -28,7 +28,7 @@ ABHAY KUMAR YADAV
 
 <!-- ==================== TECH UNIVERSE ==================== -->
 
-<img src="https://skillicons.dev/icons?i=py,cpp,js,react,nextjs,fastapi,nodejs,express,postgresql,mongodb,mysql,firebase,tailwind,docker,git,github,vercel,aws&perline=18" alt="Technology Stack" />
+<img src="https://skillicons.dev/icons?i=py,cpp,js,react,nodejs,express,postgresql,mongodb,mysql,firebase,tailwind,git,github,vercel&perline=18" alt="Technology Stack" />
 
 <br /><br />
 
